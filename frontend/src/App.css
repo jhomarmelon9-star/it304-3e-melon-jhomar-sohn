@@ -14,3 +14,33 @@ button.danger { color: #b3261e; border-color: #b3261e; }
 .list li { background: #fff; border: 1px solid #e3e1da; border-radius: 10px; padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 .list li .row { margin: 0; flex: 1; }
 .actions { display: flex; gap: 6px; }
+.add-doc-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 420px;
+  padding: 16px;
+  margin-bottom: 24px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+}
+.add-doc-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+}
+.add-doc-form input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.form-message {
+  margin: 0;
+  padding: 8px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+.form-error { background: #fdecea; color: #b71c1c; }
+.form-success { background: #e8f5e9; color: #1b5e20; }
